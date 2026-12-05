@@ -5,7 +5,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        Send a correction here. Do not send a security problem: see SECURITY.md for that.
+        Send a correction here. Do not send a security problem. See SECURITY.md for that.
   - type: input
     id: chapter
     attributes:
@@ -17,7 +17,7 @@ body:
     id: what-is-wrong
     attributes:
       label: What the book says, and what is true
-      description: Quote the sentence or the code block, then say what it should be.
+      description: Quote the sentence or the code block. Then say what it must be.
     validations:
       required: true
   - type: input

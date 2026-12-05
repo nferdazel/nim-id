@@ -15,9 +15,9 @@ and the maintainer.
 
 A useful report includes:
 
-- what is affected: the site, a CI workflow, the deploy script under `ops/`, or a repository setting;
-- what you did and what happened, with the smallest reproduction;
-- the impact you believe it has, and any suggested fix.
+- What is affected: the site, a CI workflow, the deploy script under `ops/`, or a repository setting.
+- What you did and what happened. Include the smallest reproduction.
+- The impact that you believe it has. Include any suggested fix.
 
 Do not include real credentials, personal data or a host dump.
 
@@ -25,30 +25,31 @@ Do not include real credentials, personal data or a host dump.
 
 In scope:
 
-- a committed secret, token or credential anywhere in the repository or its history;
-- a workflow in `.github/workflows` that could be made to execute code from a pull request, a fork,
-  or an untrusted input;
-- `ops/scripts/deploy-static.sh` and `ops/scripts/setup-vps.sh`, as written here;
-- content that is not what the repository claims to ship, such as a PDF built from a different
-  source than the site;
-- anything that would let a stranger publish to the site.
+- A committed secret, token or credential anywhere in the repository or its history.
+- A workflow in `.github/workflows` that can execute code from a pull request, a fork, or an
+  untrusted input.
+- `ops/scripts/deploy-static.sh` and `ops/scripts/setup-vps.sh`, as written here.
+- Content that is not what the repository claims to ship. One example is a PDF built from a different
+  source than the site.
+- Anything that can let a stranger publish to the site.
 
 Out of scope:
 
-- a factual error or a typo in a chapter: that is an errata issue, not a security report;
-- the host itself: firewall, podman, systemd, Caddy and TLS;
-- the VPS provider and Cloudflare;
-- the content of an example program: the examples run on the reader's machine with no privileges, so
-  a chapter that teaches something unwise is an editorial problem, not a vulnerability.
+- A factual error or a typo in a chapter. That is an errata issue, not a security report.
+- The host itself: firewall, podman, systemd, Caddy, and TLS.
+- The VPS provider and Cloudflare.
+- The content of an example program. The examples run on the reader's machine with no privileges. A
+  chapter that teaches an unwise action is an editorial problem, not a vulnerability.
 
 ## What happens next
 
-Single maintainer, no formal response deadline, no bug bounty. A confirmed report is fixed on `main`;
-if the fix changes the site, the next deploy publishes it. A leaked credential is revoked first and
-the history is dealt with after the revocation, never before.
+The project has a single maintainer, no formal response deadline, and no bug bounty. The maintainer
+fixes a confirmed report on `main`. If the fix changes the site, the next deploy publishes it. The
+maintainer revokes a leaked credential first. The maintainer removes it from the history after the
+revocation, never before.
 
 ## Handling
 
-The repository is public and its whole history is public, so a secret committed once must be treated
-as leaked even if the commit is later removed. `gitleaks` runs in CI on every push and pull request to
-catch this before it lands.
+The repository is public and its whole history is public. Treat a secret that entered a commit as
+leaked, even if a later commit removes it. `gitleaks` runs in CI on every push and pull request,
+before a change reaches `main`.

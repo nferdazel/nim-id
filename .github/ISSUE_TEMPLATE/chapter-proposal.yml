@@ -6,14 +6,14 @@ body:
     id: proposal
     attributes:
       label: What you propose
-      description: The chapter or change, and the gap in the book it fills.
+      description: The chapter or change, and the gap that it fills in the book.
     validations:
       required: true
   - type: textarea
     id: reader
     attributes:
       label: Who it is for
-      description: The reader you have in mind, and what they already know.
+      description: The intended reader, and what that reader already knows.
     validations:
       required: true
   - type: dropdown

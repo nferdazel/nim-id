@@ -15,6 +15,18 @@ Nim. Jangan menjelaskan apa itu variabel. Jelaskan apa yang **berbeda** di Nim.
   dengan `const`."
 - Jangan campur dengan "Anda", "lu", "gue". Tanpa emoji.
 
+## Bahasa Inggris
+
+Semua teks bahasa Inggris mengikuti ASD-STE100 Simplified Technical English:
+
+- Kalimat prosedur maksimal 20 kata; kalimat deskriptif maksimal 25 kata. Satu instruksi per kalimat.
+- Kalimat aktif dan tense sederhana. Tanpa present perfect dan tanpa klausa `-ing`.
+- Satu kata satu arti. Rangkaian kata benda maksimal tiga kata.
+- Hanya `can`, `cannot`, `must`, `will`. Tanpa `should`, `would`, `may`, `might`, `shall`, dan tanpa
+  kontraksi.
+- Tanpa titik koma, idiom, atau metafora.
+- Kode, path, nama API, dan teks error ditulis apa adanya.
+
 ## Dua bahasa
 
 - Setiap bab ada dua: `books/id/chapters/<name>.qmd` dan `books/en/chapters/<name>.qmd`,
